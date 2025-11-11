@@ -1,0 +1,105 @@
+#background{
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width:100%;
+    height: 100%;
+background: linear-gradient(
+    120deg,
+        #c5d3dc 0%,
+        #c5d3dc 60%,
+        #f5a623 60%,
+        #f5a623 100%
+);
+z-index: -1;
+}
+#heading{
+    text-align: center;
+    position: absolute;
+    top:70px;
+    left:500px;
+}
+#main{
+    
+    height:420px;
+    width:700px;
+    position: relative;
+    z-index: 1;
+    top:170px;
+    left: 200px;
+    display: flex;
+    gap:2px;
+}
+#about_me{
+border:2x,solid, red;
+height:420px;
+width:234px;
+position: relative;
+z-index: 2;
+
+
+}
+#about_me img{
+    height:420px;
+
+background-size:cover;
+
+}
+#about_me h1{
+    text-align: center;
+    position: absolute;
+    color:white;
+    top:120px;
+    left:40px;
+    font-style: oblique;
+
+}
+
+
+#skillset{
+    border:2x,solid, red;
+height:420px;
+width:234px;
+position: relative;
+z-index: 2;
+
+
+
+}
+#skillset img{
+    height:420px;
+   
+  
+
+}
+#skillset h1{
+    position: absolute;
+    font-style: oblique;
+    color:white;
+    top:120px;
+    left:40px;
+}
+#contact{
+border:2x,solid, red;
+height:420px;
+width:234px;
+position: relative;
+z-index: 2;
+
+}
+#contact img{
+    height:420px;
+    width: 234px;
+    object-fit: cover;
+
+    
+}
+#contact h1{
+    position: absolute;
+    font-style: oblique;
+    color:white;
+    text-shadow: black;
+    top: 120px;
+    left: 40px;
+    
+}
